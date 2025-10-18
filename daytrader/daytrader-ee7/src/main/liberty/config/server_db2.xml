@@ -1,17 +1,17 @@
 <server>
   <featureManager>
-    <feature>ejb-3.2</feature>
-    <feature>servlet-3.1</feature>
-    <feature>jsf-2.2</feature>
-    <feature>jpa-2.1</feature>
-    <feature>mdb-3.2</feature>
-    <feature>wasJmsServer-1.0</feature>
-    <feature>wasJmsClient-2.0</feature>
-    <feature>cdi-1.2</feature>
-    <feature>websocket-1.1</feature>
-    <feature>concurrent-1.0</feature>
-    <feature>jsonp-1.0</feature>
-    <feature>beanValidation-1.1</feature>
+    <feature>enterpriseBeans-4.0</feature>
+    <feature>servlet-6.0</feature>
+    <feature>faces-4.0</feature>
+    <feature>persistence-3.1</feature>
+    <feature>messaging-3.1</feature>
+    <feature>messagingServer-3.0</feature>
+    <feature>messagingClient-3.0</feature>
+    <feature>cdi-4.0</feature>
+    <feature>websocket-2.1</feature>
+    <feature>concurrent-3.0</feature>
+    <feature>jsonp-2.1</feature>
+    <feature>beanValidation-3.0</feature>
     <feature>localConnector-1.0</feature>
   </featureManager>
 
@@ -66,6 +66,6 @@
   </jmsActivationSpec>
 
   <jmsActivationSpec id="eis/TradeStreamerMDB">
-    <properties.wasJms destinationRef="TradeStreamerTopic" destinationType="javax.jms.Topic" />
+    <properties.wasJms destinationRef="TradeStreamerTopic" destinationType="jakarta.jms.Topic" />
   </jmsActivationSpec>
 </server>
